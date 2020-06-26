@@ -10,6 +10,9 @@ Maar een pagina zou moeten werken zonder Javascript en CSS te gebruiken. Ondanks
 
 <img width="1195" alt="Screenshot 2020-06-26 at 10 57 18" src="https://user-images.githubusercontent.com/60734114/85840058-27478080-b79c-11ea-88b3-e70daa9e7025.png">
 
+
+ 
+
 Maar wat wel een mooi voorbeeld is, is google. Zodra je daar de Javascript uitzet kan je de informatie en afbeeldingen blijven zien. Het werkt allemaal wel iets minder mooi maar de belangrijke informatie is nog aanwezig. Zie foto hieronder: 
 
 
@@ -18,8 +21,17 @@ Maar wat wel een mooi voorbeeld is, is google. Zodra je daar de Javascript uitze
 
 
 
+# Zelf toepassen
+Mijn idee was om al je matches op een pagina te weergeven. Per match kan je op een een button drukken, hierdoor word de informatie weergeven van deze persoon. Zodra je Javascript uitzet staat de informatie standaard onder de match. Het is hierdoor wel minder dynamisch maar de informatie is nog steeds te zien. Als je dan ook nog de CSS uit zou zetten ziet de pagina er niet heel mooi meer uit maar je kan de informatie + foto nog per match zien. Ik bouw het als volgt op:
 
+HTML:
+Ik maak basis elementen aan. In deze elementen zet ik informatie neer van de matches + abeeldingen.
 
+CSS:
+Ik voeg vormgeving toe aan de pagina. Hierdoor kan je de matches in een mooi overzicht zien.
+
+JS:
+Ik voeg dynamische elementen toe waardoor het mogelijk is om op een button te drukken en de informatie op het scherm te weergeven.
 
 
 ### Bronnen 
