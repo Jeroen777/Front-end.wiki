@@ -1,9 +1,9 @@
-* Progressive enhancement
+* [Progressive enhancement](https://github.com/Jeroen777/Front-end/wiki/Progressive-enhancement)
 
-* Scope
+* [Scope](https://github.com/Jeroen777/Front-end/wiki/Scope)
 
-* Context
+* [Context](https://github.com/Jeroen777/Front-end/wiki/Context)
 
-* Closure
+* [Closure](https://github.com/Jeroen777/Front-end/wiki/Closure)
 
-* Hoisting
+* [Hoisting](https://github.com/Jeroen777/Front-end/wiki/Hoisting)
