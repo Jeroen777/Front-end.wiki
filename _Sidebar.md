@@ -1,3 +1,5 @@
+# [Wiki home](https://github.com/Jeroen777/Front-end/wiki)
+
 * [Progressive enhancement](https://github.com/Jeroen777/Front-end/wiki/Progressive-enhancement)
 
 * [Scope](https://github.com/Jeroen777/Front-end/wiki/Scope)
