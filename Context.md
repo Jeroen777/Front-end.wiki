@@ -5,14 +5,16 @@ Context is de waarde van het This keyword. This verwijst naar het object dat de 
 **This =** The object that is excecuting the current function(“JavaScript this Keyword”, 2018, 00:15–02:20).
 
 ### Global
+Als je alleen this console logt dan krijg je het globale object windows te zien in de browser. 
 ```js script
-//hiermee krijg je het globale object window in de browser
 function speelPlaystation() {
     console.log(this);
 };
-
+ 
 speelPlaystation();
 ```
+Het resultaat:  
+<img width="965" alt="Screenshot 2020-06-28 at 01 59 59" src="https://user-images.githubusercontent.com/60734114/85934467-19504780-b8e3-11ea-9973-a18aca139e9d.png">
 
 ### Function
 In het voorbeeld hieronder word this.type = type; gedaan. Als je een nieuwe operator maakt word er ook een nieuw leeg object gemaakt. This verwijst bij de operator naar het nieuwe object {}. Hierdoor wordt Canon als een nieuw object met type: canon weergeven.
